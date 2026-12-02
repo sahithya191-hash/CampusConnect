@@ -35,7 +35,7 @@ export default function AdminDashboard() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/complaints",
+        "https://campusconnect-z996.onrender.com/api/complaints",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -68,7 +68,7 @@ export default function AdminDashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/complaints/${id}`,
+        `https://campusconnect-z996.onrender.com/api/complaints/${id}`,
         {
           method: "PATCH",
           headers: {

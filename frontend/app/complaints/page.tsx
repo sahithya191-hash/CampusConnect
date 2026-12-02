@@ -29,7 +29,7 @@ export default function Complaints() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/complaints",
+        "https://campusconnect-z996.onrender.com/api/complaints",
         {
           method: "POST",
           headers: {
